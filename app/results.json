@@ -59,7 +59,11 @@
       "home": 3,
       "away": 4,
       "venue": "Estadio Jalisco",
-      "leg": 2
+      "leg": 2,
+      "score": [
+        2,
+        2
+      ]
     },
     {
       "id": "401931996",
