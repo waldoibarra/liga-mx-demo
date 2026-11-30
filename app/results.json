@@ -98,6 +98,46 @@
       "home": 1,
       "away": 6,
       "venue": "Estadio Banorte",
+      "leg": 2,
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "401931984",
+      "date": "2026-12-02T20:00Z",
+      "phase": 1,
+      "home": 4,
+      "away": 1,
+      "venue": "Estadio Nemesio Díez Riega",
+      "leg": 1
+    },
+    {
+      "id": "401931999",
+      "date": "2026-12-02T20:00Z",
+      "phase": 1,
+      "home": 5,
+      "away": 0,
+      "venue": "Estadio BBVA",
+      "leg": 1
+    },
+    {
+      "id": "401931985",
+      "date": "2026-12-05T20:00Z",
+      "phase": 1,
+      "home": 1,
+      "away": 4,
+      "venue": "Estadio Banorte",
+      "leg": 2
+    },
+    {
+      "id": "401931987",
+      "date": "2026-12-05T20:00Z",
+      "phase": 1,
+      "home": 0,
+      "away": 5,
+      "venue": "Estadio Akron",
       "leg": 2
     }
   ]
