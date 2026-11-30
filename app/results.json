@@ -85,7 +85,11 @@
       "home": 0,
       "away": 7,
       "venue": "Estadio Akron",
-      "leg": 2
+      "leg": 2,
+      "score": [
+        4,
+        1
+      ]
     },
     {
       "id": "401932000",
