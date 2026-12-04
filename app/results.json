@@ -124,7 +124,11 @@
       "home": 5,
       "away": 0,
       "venue": "Estadio BBVA",
-      "leg": 1
+      "leg": 1,
+      "score": [
+        0,
+        0
+      ]
     },
     {
       "id": "401931985",
