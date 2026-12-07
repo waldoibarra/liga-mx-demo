@@ -150,6 +150,28 @@
       "home": 0,
       "away": 5,
       "venue": "Estadio Akron",
+      "leg": 2,
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "401938872",
+      "date": "2026-12-13T20:00Z",
+      "phase": 2,
+      "home": 0,
+      "away": 1,
+      "venue": "Estadio Akron",
+      "leg": 1
+    },
+    {
+      "id": "401938871",
+      "date": "2026-12-24T20:00Z",
+      "phase": 2,
+      "home": 1,
+      "away": 0,
+      "venue": "Estadio Banorte",
       "leg": 2
     }
   ]
