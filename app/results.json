@@ -163,7 +163,11 @@
       "home": 1,
       "away": 0,
       "venue": "Estadio Banorte",
-      "leg": 1
+      "leg": 1,
+      "score": [
+        2,
+        1
+      ]
     },
     {
       "id": "401938872",
