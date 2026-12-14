@@ -176,7 +176,15 @@
       "home": 0,
       "away": 1,
       "venue": "Estadio Akron",
-      "leg": 2
+      "leg": 2,
+      "score": [
+        2,
+        1
+      ],
+      "penalties": [
+        4,
+        5
+      ]
     }
   ]
 }
