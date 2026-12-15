@@ -186,5 +186,1231 @@
         5
       ]
     }
+  ],
+  "clausura-2027": [
+    {
+      "id": "401944096",
+      "date": "2027-01-09T01:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 11,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401943976",
+      "date": "2027-01-09T03:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 6,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944065",
+      "date": "2027-01-09T03:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 1,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944068",
+      "date": "2027-01-09T23:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 10,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401944061",
+      "date": "2027-01-10T01:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 15,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944071",
+      "date": "2027-01-10T01:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 9,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944125",
+      "date": "2027-01-10T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 0,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944098",
+      "date": "2027-01-11T00:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 12,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944070",
+      "date": "2027-01-11T02:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 5,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944067",
+      "date": "2027-01-16T01:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 14,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401943974",
+      "date": "2027-01-16T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 2,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944073",
+      "date": "2027-01-16T03:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 11,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944088",
+      "date": "2027-01-16T23:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 13,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944101",
+      "date": "2027-01-17T01:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 3,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944151",
+      "date": "2027-01-17T03:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 7,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944064",
+      "date": "2027-01-17T18:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 17,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944082",
+      "date": "2027-01-17T23:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 4,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944072",
+      "date": "2027-01-18T01:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 16,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944069",
+      "date": "2027-01-23T01:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 4,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944154",
+      "date": "2027-01-23T01:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 5,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401944156",
+      "date": "2027-01-23T03:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 1,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944063",
+      "date": "2027-01-23T23:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 9,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944077",
+      "date": "2027-01-24T01:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 8,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944120",
+      "date": "2027-01-24T01:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 6,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944062",
+      "date": "2027-01-24T03:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 0,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944131",
+      "date": "2027-01-24T23:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 15,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944074",
+      "date": "2027-01-25T01:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 10,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944106",
+      "date": "2027-01-30T01:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 14,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944076",
+      "date": "2027-01-30T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 7,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944087",
+      "date": "2027-01-30T03:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 3,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944066",
+      "date": "2027-01-30T23:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 12,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944159",
+      "date": "2027-01-30T23:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 13,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944105",
+      "date": "2027-01-31T01:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 11,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944346",
+      "date": "2027-01-31T01:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 17,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944079",
+      "date": "2027-01-31T03:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 16,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944343",
+      "date": "2027-01-31T23:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 15,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944339",
+      "date": "2027-02-06T01:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 8,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944083",
+      "date": "2027-02-06T03:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 2,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944094",
+      "date": "2027-02-06T23:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 7,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944342",
+      "date": "2027-02-06T23:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 9,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401944102",
+      "date": "2027-02-07T01:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 3,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944327",
+      "date": "2027-02-07T03:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 5,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944090",
+      "date": "2027-02-07T23:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 4,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401943975",
+      "date": "2027-02-08T01:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 17,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944099",
+      "date": "2027-02-08T03:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 10,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944080",
+      "date": "2027-02-12T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 15,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944115",
+      "date": "2027-02-13T01:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 14,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944081",
+      "date": "2027-02-13T03:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 13,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944100",
+      "date": "2027-02-13T03:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 0,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944095",
+      "date": "2027-02-13T23:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 12,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944123",
+      "date": "2027-02-13T23:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 10,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944084",
+      "date": "2027-02-14T01:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 1,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944113",
+      "date": "2027-02-14T01:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 6,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944355",
+      "date": "2027-02-14T03:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 11,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944134",
+      "date": "2027-02-20T01:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 4,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401944107",
+      "date": "2027-02-20T03:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 3,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944110",
+      "date": "2027-02-20T23:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 9,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944322",
+      "date": "2027-02-20T23:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 8,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944086",
+      "date": "2027-02-21T01:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 6,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944349",
+      "date": "2027-02-21T03:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 14,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944117",
+      "date": "2027-02-21T18:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 16,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944139",
+      "date": "2027-02-22T00:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 17,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944092",
+      "date": "2027-02-22T02:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 2,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401944146",
+      "date": "2027-02-27T01:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 5,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944348",
+      "date": "2027-02-27T01:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 12,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944097",
+      "date": "2027-02-27T03:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 7,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944317",
+      "date": "2027-02-27T23:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 0,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944157",
+      "date": "2027-02-28T01:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 4,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944352",
+      "date": "2027-02-28T03:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 1,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944353",
+      "date": "2027-02-28T23:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 9,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944085",
+      "date": "2027-03-01T01:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 15,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944357",
+      "date": "2027-03-01T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 13,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944109",
+      "date": "2027-03-06T01:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 14,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401944118",
+      "date": "2027-03-06T03:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 10,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401944328",
+      "date": "2027-03-06T03:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 17,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944351",
+      "date": "2027-03-06T23:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 6,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944333",
+      "date": "2027-03-07T01:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 3,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944078",
+      "date": "2027-03-07T03:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 1,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944324",
+      "date": "2027-03-07T23:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 8,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944103",
+      "date": "2027-03-08T01:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 16,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944149",
+      "date": "2027-03-08T03:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 11,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944334",
+      "date": "2027-03-13T01:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 13,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944341",
+      "date": "2027-03-13T01:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 17,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944152",
+      "date": "2027-03-13T03:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 10,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944111",
+      "date": "2027-03-13T23:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 12,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944091",
+      "date": "2027-03-14T01:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 2,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944323",
+      "date": "2027-03-14T03:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 0,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944140",
+      "date": "2027-03-14T23:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 9,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944114",
+      "date": "2027-03-15T01:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 7,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401944160",
+      "date": "2027-03-15T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 5,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944121",
+      "date": "2027-03-20T01:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 6,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401944122",
+      "date": "2027-03-20T01:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 11,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944320",
+      "date": "2027-03-20T03:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 1,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944145",
+      "date": "2027-03-20T23:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 2,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944161",
+      "date": "2027-03-21T01:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 4,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944354",
+      "date": "2027-03-21T01:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 15,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944124",
+      "date": "2027-03-21T03:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 3,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944331",
+      "date": "2027-03-21T23:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 16,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944356",
+      "date": "2027-03-22T01:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 8,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944128",
+      "date": "2027-04-03T01:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 13,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944148",
+      "date": "2027-04-03T03:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 14,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944319",
+      "date": "2027-04-03T23:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 8,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944359",
+      "date": "2027-04-03T23:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 9,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944337",
+      "date": "2027-04-04T01:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 0,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944075",
+      "date": "2027-04-04T03:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 10,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944345",
+      "date": "2027-04-04T22:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 7,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944325",
+      "date": "2027-04-05T00:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 15,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944089",
+      "date": "2027-04-05T02:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 16,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944162",
+      "date": "2027-04-10T01:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 3,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944361",
+      "date": "2027-04-10T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 4,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944336",
+      "date": "2027-04-10T23:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 1,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944321",
+      "date": "2027-04-11T01:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 17,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944329",
+      "date": "2027-04-11T01:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 5,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944119",
+      "date": "2027-04-11T03:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 2,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944132",
+      "date": "2027-04-11T18:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 12,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944108",
+      "date": "2027-04-11T23:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 11,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401944362",
+      "date": "2027-04-12T01:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 13,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944129",
+      "date": "2027-04-17T01:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 15,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944318",
+      "date": "2027-04-17T03:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 9,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944340",
+      "date": "2027-04-17T03:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 16,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401944153",
+      "date": "2027-04-17T23:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 14,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944093",
+      "date": "2027-04-18T01:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 0,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944116",
+      "date": "2027-04-18T03:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 2,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944138",
+      "date": "2027-04-18T23:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 6,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944142",
+      "date": "2027-04-19T01:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 3,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944136",
+      "date": "2027-04-19T03:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 8,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944126",
+      "date": "2027-04-24T01:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 7,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944363",
+      "date": "2027-04-24T03:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 0,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944358",
+      "date": "2027-04-24T23:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 11,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944144",
+      "date": "2027-04-25T01:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 5,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944127",
+      "date": "2027-04-25T03:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 10,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944130",
+      "date": "2027-04-25T23:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 12,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944332",
+      "date": "2027-04-25T23:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 13,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401944104",
+      "date": "2027-04-26T01:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 1,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944112",
+      "date": "2027-04-26T03:00Z",
+      "phase": -1,
+      "home": 8,
+      "away": 17,
+      "venue": "Estadio Caliente"
+    },
+    {
+      "id": "401944347",
+      "date": "2027-05-01T01:00Z",
+      "phase": -1,
+      "home": 13,
+      "away": 12,
+      "venue": "Estadio Libertad Financiera"
+    },
+    {
+      "id": "401944350",
+      "date": "2027-05-01T03:00Z",
+      "phase": -1,
+      "home": 16,
+      "away": 15,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944335",
+      "date": "2027-05-01T23:00Z",
+      "phase": -1,
+      "home": 17,
+      "away": 6,
+      "venue": "Estadio Olímpico Benito Juárez"
+    },
+    {
+      "id": "401944360",
+      "date": "2027-05-01T23:00Z",
+      "phase": -1,
+      "home": 7,
+      "away": 3,
+      "venue": "Estadio Hidalgo"
+    },
+    {
+      "id": "401944133",
+      "date": "2027-05-02T01:00Z",
+      "phase": -1,
+      "home": 14,
+      "away": 8,
+      "venue": "Estadio Universitario"
+    },
+    {
+      "id": "401944135",
+      "date": "2027-05-02T01:00Z",
+      "phase": -1,
+      "home": 10,
+      "away": 4,
+      "venue": "Estadio Olímpico Universitario"
+    },
+    {
+      "id": "401944344",
+      "date": "2027-05-02T03:00Z",
+      "phase": -1,
+      "home": 9,
+      "away": 2,
+      "venue": "Estadio Corona"
+    },
+    {
+      "id": "401944147",
+      "date": "2027-05-02T23:00Z",
+      "phase": -1,
+      "home": 0,
+      "away": 5,
+      "venue": "Estadio Akron"
+    },
+    {
+      "id": "401944150",
+      "date": "2027-05-03T01:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 11,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944143",
+      "date": "2027-05-08T01:00Z",
+      "phase": -1,
+      "home": 12,
+      "away": 7,
+      "venue": "Estadio Cuauhtémoc"
+    },
+    {
+      "id": "401944141",
+      "date": "2027-05-08T03:00Z",
+      "phase": -1,
+      "home": 4,
+      "away": 16,
+      "venue": "Estadio Nemesio Díez Riega"
+    },
+    {
+      "id": "401944155",
+      "date": "2027-05-08T23:00Z",
+      "phase": -1,
+      "home": 11,
+      "away": 9,
+      "venue": "Estadio Corregidora"
+    },
+    {
+      "id": "401944326",
+      "date": "2027-05-08T23:00Z",
+      "phase": -1,
+      "home": 3,
+      "away": 17,
+      "venue": "Estadio Jalisco"
+    },
+    {
+      "id": "401944364",
+      "date": "2027-05-09T01:00Z",
+      "phase": -1,
+      "home": 2,
+      "away": 14,
+      "venue": "Estadio Banorte"
+    },
+    {
+      "id": "401944158",
+      "date": "2027-05-09T03:00Z",
+      "phase": -1,
+      "home": 5,
+      "away": 10,
+      "venue": "Estadio BBVA"
+    },
+    {
+      "id": "401944338",
+      "date": "2027-05-09T23:00Z",
+      "phase": -1,
+      "home": 6,
+      "away": 8,
+      "venue": "Estadio León"
+    },
+    {
+      "id": "401944137",
+      "date": "2027-05-10T01:00Z",
+      "phase": -1,
+      "home": 15,
+      "away": 0,
+      "venue": "Estadio Victoria"
+    },
+    {
+      "id": "401944330",
+      "date": "2027-05-10T03:00Z",
+      "phase": -1,
+      "home": 1,
+      "away": 13,
+      "venue": "Estadio Banorte"
+    }
   ]
 }
